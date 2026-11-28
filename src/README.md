@@ -61,7 +61,7 @@ description: 2026便宜机场推荐与评测汇总，整理套餐价格、试用
 | 31 | [云图高速](/vpnrecs/yuntu-airport/) 新上 | 25元 150GB/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://super.yuntujc.cc/#/register?code=8YGrHaR5" aria-label="点击购买 云图高速" rel="sponsored nofollow">点击购买</a> |
 | 32 | [梦想云](/vpnrecs/dreamcl/) | 8.8元 100GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://gx.dreamcl.sbs/#/register?code=GFUAEweX" aria-label="点击购买 梦想云" rel="sponsored nofollow">点击购买</a> |
 | 33 | [加速啦](/vpnrecs/kewe92tu/) | 10元 80G/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://jiasu.la/?r=39116" aria-label="点击购买 加速啦" rel="sponsored nofollow">点击购买</a> |
-| 34 | [寰宇云](/vpnrecs/huanyuyun/) | 18元 150GB/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a" aria-label="点击购买 寰宇云" rel="sponsored nofollow">点击购买</a> |
+| 34 | [寰宇云](/vpnrecs/huanyuyun/) | 18元 150GB/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://hyy888.cc/#/register?code=W82s7u2a" aria-label="点击购买 寰宇云" rel="sponsored nofollow">点击购买</a> |
 | 35 | [百变小樱](/vpnrecs/jd2i293q/) | 15元 100G/30天 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.bbxy88.xyz/v2/register?code=WuuD" aria-label="点击购买 百变小樱" rel="sponsored nofollow">点击购买</a> |
 | 36 | [纵云梯](/vpnrecs/e5lzcgzg/) | 10元 60G/30天 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://zongyunti.com/?r=60147" aria-label="点击购买 纵云梯" rel="sponsored nofollow">点击购买</a> |
 | 37 | [Runway](/vpnrecs/runway/) | 9.9元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.runwayhz.com/#/register?code=RiIDywqb" aria-label="点击购买 Runway" rel="sponsored nofollow">点击购买</a> |
@@ -402,7 +402,7 @@ Sogo云定位偏新手友好，提供自研客户端一键使用，同时支持�
 
 ### 寰宇云
 
-寰宇云官网地址：[vip4.huanyuyunbest.com](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a)
+寰宇云官网地址：[hyy888.cc](https://hyy888.cc/#/register?code=W82s7u2a)
 
 最便宜的订阅为 18元 150GB/月，活动后约 14元。
 有 一次性订阅。
@@ -411,12 +411,12 @@ Sogo云定位偏新手友好，提供自研客户端一键使用，同时支持�
 
 | 套餐名称 | 价格 | 流量 | 适用人群 | 购买链接 |
 |----------|------|------|----------|----------|
-| 限定年付小包 | 89元/年 | 60GB/月 | 轻度小流量用户、备用线用户 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
-| 卫星 | 18元/月（折后约14元） | 150GB/月 | 轻度到中度日常用户 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
-| 行星 | 34元/月 | 300GB/月 | 中度流媒体与 AI 工具用户 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
-| 恒星 | 60元/月 | 600GB/月 | 重度多设备用户 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
-| 巨量不限时 | 168元/一次性 | 1000GB 总量 | 低频备用需求 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
-| 海量不限时 | 398元/一次性 | 3000GB 总量 | 中长期非连续高频用户 | [立即购买](https://vip4.huanyuyunbest.com/#/register?code=W82s7u2a) |
+| 限定年付小包 | 89元/年 | 60GB/月 | 轻度小流量用户、备用线用户 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
+| 卫星 | 18元/月（折后约14元） | 150GB/月 | 轻度到中度日常用户 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
+| 行星 | 34元/月 | 300GB/月 | 中度流媒体与 AI 工具用户 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
+| 恒星 | 60元/月 | 600GB/月 | 重度多设备用户 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
+| 巨量不限时 | 168元/一次性 | 1000GB 总量 | 低频备用需求 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
+| 海量不限时 | 398元/一次性 | 3000GB 总量 | 中长期非连续高频用户 | [立即购买](https://hyy888.cc/#/register?code=W82s7u2a) |
 
 ---
 
