@@ -20,9 +20,7 @@ tags:
 >
 > 主站原文：[https://www.ermao.net/blog/flybit/](https://www.ermao.net/blog/flybit/)
 
-flybit 是一款 15 元 128G 起步的 IEPL 专线机场，卖点集中在低门槛月付、不限设备、流媒体与 ChatGPT 解锁，以及一次性不限时流量包。适合预算有限、又希望先用低价套餐验证晚高峰表现的用户。
-
-
+FlyBit 有月付和一次性流量包。经常用，可以先看月付；偶尔用或只留一条备用线路，再比较不限时流量包。
 
 ## flybit机场官网地址
 
@@ -32,26 +30,20 @@ flybit 是一款 15 元 128G 起步的 IEPL 专线机场，卖点集中在低门
 
 ## flybit机场怎么样？
 
-flybit机场是一家主打高性价比的机场，提供**IEPL专线**节点，即使在晚高峰也能保证稳定的连接速度。最低套餐仅需**15元/月**，包含**128G流量**，非常适合对流量需求适中但追求稳定体验的用户。
-
-**主要特点：**
-- **全专线节点**：采用IEPL专线，延迟低，稳定性高。
-- **解锁流媒体**：支持解锁 Netflix、Disney+、YouTube Premium 等主流流媒体平台。
-- **ChatGPT支持**：节点支持访问 ChatGPT、Bing AI 等人工智能服务。
-- **高性价比**：入门套餐价格低廉，且节点质量不打折。
-- **全天候可用**：近期增加了很多节点，几乎全部节点全天候可用。
+FlyBit 的线路资料列有 IEPL 专线，可通过通用订阅导入第三方客户端。选套餐之前，先确认常用设备能导入，再用自己平时的网络试一试。常看视频或用 ChatGPT 的话，也顺手测一下对应节点。
 
 ## flybit机场套餐价格
 
-flybit机场提供多种套餐选择，满足不同用户的需求。最便宜的入门套餐仅需15元即可获得128G流量。
+- **月付**：历史入门档为 **15 元/月，128G/月**，按月给流量。
+- **不限时流量包**：一次付费、按总流量扣减，不是 15 元月付那一档。
 
 > 套餐表由主站结构化数据统一维护，请查看[主站原文](https://www.ermao.net/blog/flybit/)获取当前版本。
 
-*(注：具体套餐内容请以官网最新显示为准，购买前记得领取首页优惠券)*
+下单时看清实付金额、总流量和有效期。
 
 ## flybit机场节点与速度测速
 
-作为一款主打性价比的机场，flybit的速度表现相当不错。晚高峰时段也能轻松跑满宽带，观看4K视频无压力。
+下图是旧测速记录。晚高峰用起来怎么样，建议在自己常用的网络和节点上再试一次。
 
 ![flybit机场测速](https://image.ermao.net/images/article/q8yp9r2b/image-1.png)
 
@@ -61,17 +53,17 @@ flybit机场支持 Clash、Shadowrocket、V2Ray 等主流代理客户端。
 
 ### 客户端下载
 - **Android**: [Clash for Android 下载与配置教程](https://www.ermao.net/article/eh8f4n86/)
-- **Windows**: [Clash for Windows 下载与配置教程](https://www.ermao.net/article/0gematwc/)
-- **iOS**: [Clash Stash / Shadowrocket 下载教程](https://www.ermao.net/article/z747kgjd/) (需外区Apple ID)
-- **Mac**: [ClashX Pro 下载与配置教程](https://www.ermao.net/article/0gematwc/)
+- **Windows**: [Clash Verge 下载与配置教程（Windows）](https://www.ermao.net/article/0gematwc/)
+- **iOS**: [Shadowrocket 下载与配置教程](https://www.ermao.net/article/z747kgjd/) (需外区Apple ID)
+- **Mac**: [Clash Verge 下载与配置教程（macOS）](https://www.ermao.net/article/0gematwc/)
 
 ## 常见问题 (FAQ)
 
 ### flybit机场跑路了吗？
-目前flybit机场运营正常，且近期新增了节点，稳定性有保障。建议关注机场官方公告群获取最新动态。
+如果官网或节点一时连不上，先看服务商公告，再用原客户端更新订阅、换节点试一次。单次连不上不能判断服务是否停运。
 
 ### flybit机场好用吗？
-对于追求性价比的用户来说，flybit是一个非常不错的选择。15元/月的价格能享受到IEPL专线服务，在同价位机场中极具竞争力。
+经常用，先试月付；只是备用，先看一次性流量包的总价和总量。两种都先确认自己的客户端能正常导入。
 
 ### 为什么节点无法使用？
 1. 请检查订阅链接是否过期或流量是否用尽。
@@ -87,7 +79,7 @@ flybit机场支持 Clash、Shadowrocket、V2Ray 等主流代理客户端。
 
 ## 总结
 
-如果你正在寻找一款便宜、稳定且能够解锁流媒体的机场，**flybit机场**绝对值得一试。15元起的门槛极低，无论是作为主力机场还是备用机场都非常合适。
+第一次用 FlyBit，可以先试常用设备、常用节点和晚高峰。都能满足需要，再决定按月买还是留一个不限时流量包。
 
 [立即注册flybit机场试用](https://goflybit.com/#/register?code=7h1NCdM7)
 
