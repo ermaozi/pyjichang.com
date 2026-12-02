@@ -51,7 +51,7 @@ description: 2026便宜机场推荐与评测汇总，整理套餐价格、试用
 | 21 | [智联网络](/vpnrecs/zlwl-airport/) | 5元 500GB/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://a.zlwl.org/auth/register?code=dre2B4" aria-label="点击购买 智联网络" rel="sponsored nofollow">点击购买</a> |
 | 22 | [灯塔cloud](/vpnrecs/osp1vx6y/) | 10元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.dengta.cloud/#/register?code=n4jB4z5R" aria-label="点击购买 灯塔cloud" rel="sponsored nofollow">点击购买</a> |
 | 23 | [闪狐云](/vpnrecs/bls8yo25/) | 20元 120G/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://erozi01.ffvipaff.cc/register?aff=NCO1w4Iv" aria-label="点击购买 闪狐云" rel="sponsored nofollow">点击购买</a> |
-| 24 | [极连云](/vpnrecs/jilianyun/) | 96元 60GB/年 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.jlcvipaff.cc/#/register?code=GHDiZb1m" aria-label="点击购买 极连云" rel="sponsored nofollow">点击购买</a> |
+| 24 | [极连云](/vpnrecs/jilianyun/) | 96 元/年，60 GB/月（资料记录） | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.jlcvipaff.cc/#/register?code=GHDiZb1m" aria-label="点击购买 极连云" rel="sponsored nofollow">点击购买</a> |
 | 25 | [唯兔云](/vpnrecs/weituyun/) | 现价待核实 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://a01.v2cvipaff.cc/#/?code=iaD6AgSx" aria-label="点击购买 唯兔云" rel="sponsored nofollow">点击购买</a> |
 | 26 | [Danke](/vpnrecs/danke/) | 3元 88GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.dankewed.com/#/register?code=a0zksG3J" aria-label="点击购买 Danke" rel="sponsored nofollow">点击购买</a> |
 | 27 | [CyberGuard](/vpnrecs/4m7fg8r9/) | 18元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.cyberguard.best/#/register?code=yoyUW3R9" aria-label="点击购买 CyberGuard" rel="sponsored nofollow">点击购买</a> |
@@ -67,7 +67,7 @@ description: 2026便宜机场推荐与评测汇总，整理套餐价格、试用
 | 37 | [Runway](/vpnrecs/runway/) | 9.9元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.runwayhz.com/#/register?code=RiIDywqb" aria-label="点击购买 Runway" rel="sponsored nofollow">点击购买</a> |
 | 38 | [二猫云](/vpnrecs/ermaoyun/) | 16元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://v01.2maoyunaff.cc/#/register?code=6n2UaV1A" aria-label="点击购买 二猫云" rel="sponsored nofollow">点击购买</a> |
 | 39 | [白羊星](/vpnrecs/zuuzyvvh/) | 12元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://baiyangxi.com/#/register?code=gelkjfjz" aria-label="点击购买 白羊星" rel="sponsored nofollow">点击购买</a> |
-| 40 | [光速云](/vpnrecs/guangsuyun/) | 99元 59GB/年 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.gsyvipaff.com/#/?code=d1eMb3ku" aria-label="点击购买 光速云" rel="sponsored nofollow">点击购买</a> |
+| 40 | [光速云](/vpnrecs/guangsuyun/) | 99 元/年，59 GB/月（历史记录） | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.gsyvipaff.com/#/?code=d1eMb3ku" aria-label="点击购买 光速云" rel="sponsored nofollow">点击购买</a> |
 | 41 | [掌中世界](/vpnrecs/7eogfldo/) | 27元 150GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://qq.zjs2025.com/user/register?code=S74QiRGN" aria-label="点击购买 掌中世界" rel="sponsored nofollow">点击购买</a> |
 | 42 | [山水云](/vpnrecs/2k7jn2n8/) | 14.99元 100G/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ss2.byvvcsx.com/#/register?code=zQA4TyPT" aria-label="点击购买 山水云" rel="sponsored nofollow">点击购买</a> |
 | 43 | [光年梯](/vpnrecs/guangnianti/) | 18元 110G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi02.gntvipaff.cc/#/?code=FSEQIfPr" aria-label="点击购买 光年梯" rel="sponsored nofollow">点击购买</a> |
@@ -887,7 +887,7 @@ OKAC/OKANC 已出现线路持续异常、官网不可访问、客服与管理响
 
 官网地址：[ermaozi01.gsyvipaff.com](https://ermaozi01.gsyvipaff.com/#/?code=d1eMb3ku)
 
-最便宜的订阅有8.25元 59G/月。IEPL专线，适合需要稳定低延迟的用户。
+历史轻量档为年付 99 元、每月 59 GB，折合 8.25 元/月。当前在售套餐看结算页。IEPL专线，适合需要稳定低延迟的用户。
 
 ---
 
@@ -895,7 +895,7 @@ OKAC/OKANC 已出现线路持续异常、官网不可访问、客服与管理响
 
 官网地址：[jly01.jiliancloud.net](https://a01.jlyvipaff.cc/#/register?code=GHDiZb1m)
 
-最便宜的订阅有8元 60G/月。提供高性价比的IEPL专线服务，支持Trojan和Shadowsocks。
+已记录的轻量档为年付 96 元、每月 60 GB，折合 8 元/月。当前在售套餐看结算页。提供高性价比的IEPL专线服务，支持Trojan和Shadowsocks。
 
 ---
 
