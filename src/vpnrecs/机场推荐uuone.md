@@ -1,7 +1,7 @@
 ---
-title: ✈️机场推荐【uuone】 - BGP中转、主流客户端支持
+title: ✈️机场推荐【uuone】 - 月付套餐、订阅格式
 description: >-
-  uuone机场怎么样？本文实测uuone机场速度、稳定性与流媒体解锁能力，月付仅12元享150G流量、BGP三网优化线路，晚高峰不限速，支持Netflix/Disney+/ChatGPT，附最新9折优惠码及Clash/Shadowrocket配置教程。
+  uuone 机场套餐对比：区分 19 元 150 GB 月付的历史记录、旧价格与优惠，说明官网入口导航和 Clash、Shadowrocket 订阅格式怎么核对。
 lastUpdated: true
 permalink: /vpnrecs/uuone/
 tags:
@@ -16,111 +16,76 @@ tags:
   - 翻墙机场
   - 机场评测
 ---
-> **内容基准与时效说明**：本站从低预算和试错成本角度整理以下资料。套餐事实与风险状态以二毛主站为基准，购买前仍需复核服务商结算页。
->
-> 主站原文：[https://www.ermao.net/blog/uuone/](https://www.ermao.net/blog/uuone/)
+[uuone 入口导航](https://uuone.at/?code=AjqYdZlJ)
 
-[uuone](https://uuone.at/?code=AjqYdZlJ) 是一家专注于提供 **高性价比** 出海加速服务的 **翻墙机场**。其核心优势在于提供 **BGP三网优化** 中转线路，确保超高性价比的同时，拥有高质量的节点表现。
-
-👉 **[点击进入 uuone 官网注册，立享高速翻墙](https://uuone.at/?code=AjqYdZlJ)**
-
-无论您是使用 **Clash**、**Shadowrocket** 还是 **V2Ray**，uuone 都能提供极佳的兼容性。特别针对晚高峰期间优化，稳定不限速，且 **流媒体解锁** 能力出色（支持 Netflix、Disney+ 等）。
-
-🔥 **独家福利**：使用本站专属优惠码 `uuone`，全场套餐 **9折** 优惠！
-
-
+2026 年 8 月 3 日的汇总记录是 **19 元/月、150 GB**。旧稿里的 12 元月付和九折优惠未核实为当前报价；实际能买到什么套餐，以结算页为准。 [打开入口导航](https://uuone.at/?code=AjqYdZlJ)
 
 ## 目录
-- [🎯 uuone 机场怎么样？概览与官网](#overview)
-- [💳 uuone 价格套餐与最新优惠码](#price)
-- [🏆 uuone 优势特色：为什么选择 uuone？](#section-3)
-- [📥 uuone 客户端支持与使用](#usage)
-- [🔬 uuone 速度测试与晚高峰表现](#speed)
-- [🙋 常见问题解答 (FAQ)](#faq)
-- [🏆 更多机场推荐](#section-7)
+- [🎯 uuone 机场怎么样？概览与官网](#%F0%9F%8E%AF-uuone-%E6%9C%BA%E5%9C%BA%E6%80%8E%E4%B9%88%E6%A0%B7-%E6%A6%82%E8%A7%88%E4%B8%8E%E5%AE%98%E7%BD%91)
+- [💳 uuone 价格套餐与优惠记录](#%F0%9F%92%B3-uuone-%E4%BB%B7%E6%A0%BC%E5%A5%97%E9%A4%90%E4%B8%8E%E4%BC%98%E6%83%A0%E8%AE%B0%E5%BD%95)
+- [🏆 uuone 优势特色：为什么选择 uuone？](#%F0%9F%8F%86-uuone-%E4%BC%98%E5%8A%BF%E7%89%B9%E8%89%B2-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%80%89%E6%8B%A9-uuone)
+- [📥 uuone 客户端支持与使用](#%F0%9F%93%A5-uuone-%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%94%AF%E6%8C%81%E4%B8%8E%E4%BD%BF%E7%94%A8)
+- [🔬 uuone 速度测试与晚高峰表现](#%F0%9F%94%AC-uuone-%E9%80%9F%E5%BA%A6%E6%B5%8B%E8%AF%95%E4%B8%8E%E6%99%9A%E9%AB%98%E5%B3%B0%E8%A1%A8%E7%8E%B0)
+- [🙋 常见问题解答 (FAQ)](#%F0%9F%99%8B-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94-faq)
+- [🏆 更多机场推荐](#%F0%9F%8F%86-%E6%9B%B4%E5%A4%9A%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90)
 
 ---
 
+<span id="📊-uuone-节点与参数配置" aria-hidden="true"></span>
+
 ## 🎯 uuone 机场怎么样？概览与官网
 
-![uuone机场官网Logo-提供BGP三网优化翻墙服务](https://image.ermao.net/images/blog/uuone/image-1.png)
-
-**uuone** 凭借其 **BGP三网优化** 架构和极具竞争力的价格，致力于为用户提供稳定高效的 **科学上网** 体验。无论是日常浏览网页、观看 4K 流媒体，还是外贸工作需求，uuone 都能提供全天候在线的高效服务。
-
-### 📊 uuone 节点与参数配置
+![uuone 机场标志](https://image.ermao.net/images/blog/uuone/image-1.png)
 
 | 项目 | 详情 |
-|------|------|
-| 🌐 **官网地址** | [uuone.de](https://uuone.at/?code=AjqYdZlJ) |
-| 💰 **最低价格** | ¥12/月 (150G) - 性价比极高 |
-| 🚀 **线路类型** | BGP三网优化中转 (低延迟) |
-| 🌍 **流媒体解锁** | Netflix, Disney+, HBO, YouTube 4K 等测试时可访问 |
-| 📱 **客户端支持** | Clash, Shadowrocket, Stash, V2Ray, Quantumult X |
-| 🛡️ **客服支持** | 全天候在线，工单高效响应 |
+| --- | --- |
+| 购买入口 | [uuone 入口导航](https://uuone.at/?code=AjqYdZlJ) |
+| 月付参考 | 19 元/月、150 GB（2026 年 8 月汇总记录） |
+| 线路 | 旧资料列为 BGP 中转 |
+| 客户端 | 买前先确认后台是否提供对应的订阅格式 |
 
-## 💳 uuone 价格套餐与最新优惠码
+<span id="💳-uuone-价格套餐与最新优惠码" aria-hidden="true"></span>
 
-uuone 提供多种灵活的套餐选择，满足从轻度翻墙到重度视频用户的不同流量需求。新用户注册即可使用优惠码享受折扣。
+## 💳 uuone 价格套餐与优惠记录
 
-| 套餐名称 | 原价 | **券后价** | 流量 | 特性 | 购买 |
-|----------|------|------------|------|------|------|
-| **Lite套餐** | ¥12/月 | **¥10.8** | 150G/月 | 入门首选，BGP中转 | [👉抢购](https://uuone.at/?code=AjqYdZlJ) |
-| **Pro套餐** 🌟 | ¥23/月 | **¥20.7** | 300G/月 | 进阶推荐，流量充裕 | [👉抢购](https://uuone.at/?code=AjqYdZlJ) |
-| **Max套餐** | ¥45/月 | **¥40.5** | 800G/月 | 超大流量，4K无忧 | [👉抢购](https://uuone.at/?code=AjqYdZlJ) |
-| **永久套餐** | ¥80 | **¥72** | 450G | 一次性流量，不过期 | [👉抢购](https://uuone.at/?code=AjqYdZlJ) |
+**历史套餐记录**。下表不是当前在售清单。原优惠码能否使用、450 GB 按量包是否仍在售，尚未确认。
 
-> **🎁 **uuone 最新优惠活动**：**
->
-> *   **专属优惠码**：在结算页面输入优惠码 `uuone` 即可享受 **9折优惠**。
-> *   **超低门槛**：最便宜订阅实付仅需约 **12元**，即可获得 150G/月 的高速流量。
+| 套餐 | 历史原价 | 历史券后价 | 流量 | 入口 |
+| --- | --- | --- | --- | --- |
+| Lite | ¥12/月 | ¥10.80 | 150 GB/月 | [打开入口导航](https://uuone.at/?code=AjqYdZlJ) |
+| Pro | ¥23/月 | ¥20.70 | 300 GB/月 | [打开入口导航](https://uuone.at/?code=AjqYdZlJ) |
+| Max | ¥45/月 | ¥40.50 | 800 GB/月 | [打开入口导航](https://uuone.at/?code=AjqYdZlJ) |
+| 一次性流量包 | ¥80 | ¥72 | 450 GB | [打开入口导航](https://uuone.at/?code=AjqYdZlJ) |
+
+<span id="🚀-bgp三网优化-晚高峰不限速" aria-hidden="true"></span>
+<span id="🎬-全球流媒体测试时可访问" aria-hidden="true"></span>
+<span id="💯-超高性价比-高效服务" aria-hidden="true"></span>
+
 ## 🏆 uuone 优势特色：为什么选择 uuone？
 
-### 🚀 BGP三网优化 + 晚高峰不限速
-- **优质线路**：采用 **BGP 三网优化** 线路，智能分配最佳入口，有效降低网络延迟，连接更稳定。
-- **晚高峰保障**：特别优化晚高峰（20:00-24:00）时段的网络带宽表现，拒绝卡顿与丢包，保证全天候流畅的翻墙体验。
+如果只想先试用自己的网络，月付比长周期好判断。结算前看实付金额、流量重置周期和设备数；如果买按量包，再核对有效期。
 
-### 🎬 全球流媒体测试时可访问
-- **全平台支持**：原生 IP 或 DNS 解锁技术，完美支持 Netflix (奈飞), Disney+, HBO Max, DAZN, TikTok 等主流流媒体平台。
-- **4K秒开**：高速宽带加持，随时随地享受 4K 高清影音，拖拽进度条无缓冲。
-
-### 💯 超高性价比 + 高效服务
-- **价格亲民**：在同等线路质量的机场中，uuone 的定价极具诚意，最低仅需一杯奶茶钱。
-- **贴心客服**：提供全天候在线客服支持及工单系统，遇到节点连接问题能得到高效响应解决。
-
-🚀 **心动不如行动，立即体验 uuone 高速网络：** [点击直达官网注册](https://uuone.at/?code=AjqYdZlJ)
+[打开 uuone 入口导航](https://uuone.at/?code=AjqYdZlJ)
 
 ## 📥 uuone 客户端支持与使用
 
-uuone 全面支持市面上主流的第三方代理软件，无论您使用什么设备，都能轻松配置。
-
-*   **iOS (iPhone/iPad)**: 推荐使用 **Shadowrocket** (小火箭) 或 **Stash**。
-*   **Android (安卓)**: 推荐使用 **Clash Meta** (Clash for Android) 或 **v2rayNG**。
-*   **Windows (电脑)**: 推荐使用 **Clash Verge** 或 **v2rayN**。
-*   **macOS (苹果电脑)**: 推荐使用 **ClashX Pro** 或 **Clash Verge**。
-
-_注：uuone 后台提供“一键导入”功能，点击对应软件的订阅链接即可自动配置，小白也能轻松上手。_
+准备使用 Clash、Shadowrocket 或 v2rayNG，先在 uuone 后台查看有没有对应的订阅选项。站内汇总没有把它列为通用订阅；底部的客户端教程仅适用于已经拿到对应格式的情况。
 
 ## 🔬 uuone 速度测试与晚高峰表现
 
 ### 📈 晚高峰测速结果展示
 
-以下是 uuone 在晚高峰时段的真实测速表现，可以看到其带宽跑满，延迟表现优秀：
+这张图是旧稿保留的测速记录，只反映当时的节点和网络。
 
-![uuone机场晚高峰Speedtest测速-YouTube 4K流畅播放](https://image.ermao.net/images/blog/uuone/image.png)
+![uuone 历史测速截图](https://image.ermao.net/images/blog/uuone/image.png)
 
 ## 🙋 常见问题解答 (FAQ)
 
-**Q: uuone 有免费试用吗？**
-A: 暂时不提供免费试用，但其入门套餐价格极低，建议先购买月付 Lite 套餐体验。
+**12 元和 19 元哪个是现价？** 12 元是旧稿价，19 元是 2026 年 8 月的汇总记录，都不能当成今天的结算报价。
 
-**Q: uuone 支持看 Netflix 非自制剧吗？**
-A: 支持的。uuone 大部分节点都支持解锁 Netflix 非自制剧及 Disney+ 等流媒体。
+**旧优惠码还能用吗？** 可以在结算页核对是否有优惠，以下单时的实际金额为准。
 
-**Q: 购买后节点无法使用怎么办？**
-A: 请首先检查订阅链接是否更新成功，以及系统时间是否同步。如果仍无法解决，请在官网后台提交工单联系客服。
-
-**Q: 所谓的“IPLC”和 uuone 的“BGP中转”有什么区别？**
-A: IPLC 是内网专线，物理上不过墙；BGP 中转是通过国内优质服务器中继流量。虽然 IPLC 理论上更稳，但 uuone 的 BGP 优化线路在性价比上更具优势，且实际体验也非常接近专线。
+**买了以后能直接导入 Clash 或小火箭吗？** 先查看后台有没有对应订阅，不能只根据旧版教程判断。
 
 ## 🏆 更多机场推荐
 - 🌟 [2026年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
@@ -135,9 +100,6 @@ A: IPLC 是内网专线，物理上不过墙；BGP 中转是通过国内优质�
 - 如果这条线路要用于工作、直播、店铺或账号运营，最好同时准备备用机场。节点维护、临时拥塞和策略调整都很常见，别把重要场景压在一条线上。
 
 
-> **免责声明**
->
-> 本文仅用于技术学习交流，请遵守当地法律法规，合理合规使用相关服务。
 ## 📱 客户端下载与使用教程
 
 为方便用户快速上手，我们整理了详细的各平台客户端使用教程：
@@ -151,7 +113,5 @@ A: IPLC 是内网专线，物理上不过墙；BGP 中转是通过国内优质�
 
 ## 信息来源、风险与更新说明
 
-- 本页事实基准来自[二毛主站原文](https://www.ermao.net/blog/uuone/)，同步时保留主站的更新时间与风险结论。
-- 服务商宣传不等于独立验证；“专线、解锁、不限速”等信息如无测试环境说明，应理解为官方标称或有限样本。
-- 价格、流量、节点和可用性可能随时变化。首次购买建议选择短周期或小流量档，并保留订单与客服记录。
-- 本页可能含推广参数，站点可能获得佣金，但这不构成稳定性或存续保证。
+- [机场168 的 2026 年 8 月 3 日套餐记录](https://jichang168.com/airports/uuone/)
+- [二毛主站原文](https://www.ermao.net/blog/uuone/)
