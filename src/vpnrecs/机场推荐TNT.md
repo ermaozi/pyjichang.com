@@ -1,7 +1,7 @@
 ---
 title: ✈️机场推荐【TNT】 - IPLC专线、季付轻量包
 description: >-
-  TNT机场，近期新上季付轻量包，专门为用量小的用户设计，10元/月。新机场、IPLC专线。
+  TNT 季付轻量包的套餐截图记录为 30 元/季，每月发放 60 GB。
   TNT官网地址：https://ermaozi02.tntvipaff.cc
 lastUpdated: true
 permalink: /vpnrecs/4uxesz79/
@@ -18,7 +18,7 @@ tags:
 >
 > 主站原文：[https://www.ermao.net/article/4uxesz79/](https://www.ermao.net/article/4uxesz79/)
 
-TNT机场，近期新上季付轻量包，专门为用量小的用户设计，10元/月。新机场、IPLC专线。
+TNT 季付轻量包的套餐截图记录为 30 元/季，每月发放 60 GB。
 
 TNT官网地址：[https://ermaozi02.tntvipaff.cc](https://ermaozi02.tntvipaff.cc/#/register?code=f1EyPwf3)
 
@@ -30,7 +30,7 @@ TNT官网地址：[https://ermaozi02.tntvipaff.cc](https://ermaozi02.tntvipaff.c
 
 ## TNT 机场简介
 
-最便宜的订阅有10元60g/月(季付)。近期新上季付轻量包，专门为用量小的用户设计，10元/月
+下面的套餐截图显示，季付轻量包一次支付 30 元，连续三个月每月发放 60 GB，不是每季总共 60 GB，也不是每月扣 10 元。是否仍在售，以结算页为准。
 
 - 全IPLC专线，不限速
 - 原生IP解锁流媒体

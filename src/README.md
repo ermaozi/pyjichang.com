@@ -55,7 +55,7 @@ description: 2026便宜机场推荐与评测汇总，整理套餐价格、试用
 | 25 | [唯兔云](/vpnrecs/weituyun/) | 现价待核实 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://a01.v2cvipaff.cc/#/?code=iaD6AgSx" aria-label="点击购买 唯兔云" rel="sponsored nofollow">点击购买</a> |
 | 26 | [Danke](/vpnrecs/danke/) | 3元 88GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.dankewed.com/#/register?code=a0zksG3J" aria-label="点击购买 Danke" rel="sponsored nofollow">点击购买</a> |
 | 27 | [CyberGuard](/vpnrecs/4m7fg8r9/) | 18元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.cyberguard.best/#/register?code=yoyUW3R9" aria-label="点击购买 CyberGuard" rel="sponsored nofollow">点击购买</a> |
-| 28 | [TNT](/vpnrecs/4uxesz79/) | 30元 60GB/季 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi02.tntvipaff.cc/#/register?code=f1EyPwf3" aria-label="点击购买 TNT" rel="sponsored nofollow">点击购买</a> |
+| 28 | [TNT](/vpnrecs/4uxesz79/) | 30元/季，60GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi02.tntvipaff.cc/#/register?code=f1EyPwf3" aria-label="点击购买 TNT" rel="sponsored nofollow">点击购买</a> |
 | 29 | [锦云](/vpnrecs/jinyun-airport/) | 6元 50GB（月付） | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://jybdw1.wanhlj.com:8888/#/register?code=7pcmThto" aria-label="点击购买 锦云" rel="sponsored nofollow">点击购买</a> |
 | 30 | [superbiu](/vpnrecs/superbiu/) | 14元 50GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://biubiux.online/#/register?code=BasmsULb" aria-label="点击购买 superbiu" rel="sponsored nofollow">点击购买</a> |
 | 31 | [云图高速](/vpnrecs/yuntu-airport/) 新上 | 25元 150GB/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://super.yuntujc.cc/#/register?code=8YGrHaR5" aria-label="点击购买 云图高速" rel="sponsored nofollow">点击购买</a> |
@@ -694,7 +694,7 @@ OKAC/OKANC 已出现线路持续异常、官网不可访问、客服与管理响
 
 试用：无
 
-最低 20元 110G/月
+套餐截图记录的常规月付档为 20 元、110 GB/月。
 
 - 全IPLC专线，不限速
 - 原生IP解锁流媒体
@@ -935,7 +935,7 @@ OKAC/OKANC 已出现线路持续异常、官网不可访问、客服与管理响
 
 官网地址：[ermaozi02.tntvipaff.cc](https://ermaozi02.tntvipaff.cc/#/register?code=f1EyPwf3)
 
-最低 10元60g/月(季付)。全IPLC专线，不限速，适合需要原生IP解锁的用户。
+套餐截图记录的轻量包为 30 元/季，连续三个月每月发放 60 GB。在售情况以结算页为准。
 
 ---
 
