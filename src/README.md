@@ -53,7 +53,7 @@ description: 2026便宜机场推荐与评测汇总，整理套餐价格、试用
 | 23 | [闪狐云](/vpnrecs/bls8yo25/) | 20元 120G/月 | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://erozi01.ffvipaff.cc/register?aff=NCO1w4Iv" aria-label="点击购买 闪狐云" rel="sponsored nofollow">点击购买</a> |
 | 24 | [极连云](/vpnrecs/jilianyun/) | 96 元/年，60 GB/月（资料记录） | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.jlcvipaff.cc/#/register?code=GHDiZb1m" aria-label="点击购买 极连云" rel="sponsored nofollow">点击购买</a> |
 | 25 | [唯兔云](/vpnrecs/weituyun/) | 现价待核实 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://a01.v2cvipaff.cc/#/?code=iaD6AgSx" aria-label="点击购买 唯兔云" rel="sponsored nofollow">点击购买</a> |
-| 26 | [Danke](/vpnrecs/danke/) | 3元 88GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.dankewed.com/#/register?code=a0zksG3J" aria-label="点击购买 Danke" rel="sponsored nofollow">点击购买</a> |
+| 26 | [Danke](/vpnrecs/danke/) | 已停止推广 | — | — | <a class="home-summary-purchase no-external-link-icon" href="https://goflybit.com/#/register?code=7h1NCdM7" aria-label="前往 FlyBit" rel="sponsored nofollow">前往 FlyBit</a> |
 | 27 | [CyberGuard](/vpnrecs/4m7fg8r9/) | 18元 100G/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.cyberguard.best/#/register?code=yoyUW3R9" aria-label="点击购买 CyberGuard" rel="sponsored nofollow">点击购买</a> |
 | 28 | [TNT](/vpnrecs/4uxesz79/) | 30元/季，60GB/月 | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi02.tntvipaff.cc/#/register?code=f1EyPwf3" aria-label="点击购买 TNT" rel="sponsored nofollow">点击购买</a> |
 | 29 | [锦云](/vpnrecs/jinyun-airport/) | 6元 50GB（月付） | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://jybdw1.wanhlj.com:8888/#/register?code=7pcmThto" aria-label="点击购买 锦云" rel="sponsored nofollow">点击购买</a> |
@@ -252,25 +252,11 @@ Runway 主打「打造极致的互联网连接跑道」，采用 Shadowsocks 协
 
 ### Danke
 
-Danke官网地址：[www.dankewed.com](https://www.dankewed.com/#/register?code=a0zksG3J)
+**本站已停止推广 Danke，建议选择 FlyBit。**
 
-最便宜套餐：3元 88GB/月。
-
-| 套餐名称 | 价格 | 流量 | 适合人群 | 购买链接 |
-| --- | --- | --- | --- | --- |
-| 年费6T特惠 | ¥68/年 | 每月 500GB（全年 6TB） | 长期稳定使用、预算优先 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-| Mini | ¥9.90/月 | 每月 500GB | 日常刷视频、AI工具中度使用 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-| Pro | ¥18.00/月 | 每月 1000GB | 多设备与重度流量用户 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-| 体验套餐 | ¥3.00/月 | 88GB/30天 | 先测试线路和稳定性 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-| 不限时500GB | ¥49.90/一次性 | 总计 500GB（用完即止） | 低频备用、按量使用 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-| 不限时1000GB | ¥89.90/一次性 | 总计 1000GB（用完即止） | 需要大容量备用流量 | [立即购买](https://www.dankewed.com/#/register?code=a0zksG3J) |
-
-这是一个主打高性价比的中转机场，官方定位是“稳定三年，低至3元/月”。提供 500GB 月付与不限时流量包，支持 AnyTLS 协议，适合想先低成本试用、再按需求升级套餐的用户。
-
-Telegram频道：[https://t.me/dankewed1](https://t.me/dankewed1)
+<a href="https://goflybit.com/#/register?code=7h1NCdM7" rel="sponsored nofollow noopener">前往 FlyBit</a> · [Danke 历史资料](/vpnrecs/danke/)
 
 ---
-
 
 ### 影子云
 
