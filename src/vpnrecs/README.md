@@ -1,6 +1,9 @@
 ---
 title: 机场推荐与套餐对比
 index: false
+sidebar: false
+toc: false
+pageInfo: false
 icon: 'mdi:airplane-takeoff'
 category:
   - 机场推荐
@@ -8,7 +11,7 @@ lastUpdated: true
 description: 对比机场套餐的付款周期、流量、通用订阅与不限时选项。先分清月付、年付折算和一次性流量包，再查看单篇详情与购买入口；已有订阅可直接按设备进入安装教程。
 ---
 
-比较 69 项机场资料：先看付款周期，再比流量。品牌名通往详情，「点击购买」通往官网。
+比较 69 项机场资料。点品牌名称看详细套餐，按预算筛出资料中的月付档；价格资料仅供对比，购买以结算页为准。
 
 [套餐对比](#按预算快速筛选) · [付款前核对](#付款前核对这四项) · [已有订阅，去配置](#选好后按设备开始)
 
@@ -16,7 +19,11 @@ description: 对比机场套餐的付款周期、流量、通用订阅与不限�
 
 月付看单次实付，年付分清全年实付和月均价，一次性流量包看总价和总流量。「不限时套餐」显示商家有没有这类套餐，不代表同一行展示的是不限时价格。
 
-<div class="plan-comparison compare-v2" role="region" aria-label="机场套餐对比表，可横向滚动" tabindex="0">
+<div class="airport-directory" data-airport-directory>
+
+<AirportFilters />
+
+<div class="plan-comparison compare-v2 airport-table" role="region" aria-label="机场套餐对照表，可横向滚动" tabindex="0">
 
 | 序号 | 名称与详情 | 金额 / 流量 / 付款口径 | 通用订阅 | 不限时套餐 | 官网 |
 | ---: | --- | --- | :---: | :---: | --- |
@@ -24,9 +31,9 @@ description: 对比机场套餐的付款周期、流量、通用订阅与不限�
 | 2 | [XSUS](/vpnrecs/bc6o8acd/) | — | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://xsus.cloud/register?code=xJFcT1Dw" aria-label="点击购买 XSUS" rel="sponsored nofollow">点击购买</a> |
 | 3 | [xxyun](/vpnrecs/xxyun/) | <strong class="compare-amount">9.99元</strong><span class="compare-flow">100GB/月</span><br class="compare-break"><span class="compare-billing">月付</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.xxyun.ai/?code=HOWnn58c" aria-label="点击购买 xxyun" rel="sponsored nofollow">点击购买</a> |
 | 4 | [网际快车](/vpnrecs/wjkc/) | <strong class="compare-amount">6.8元</strong><span class="compare-flow">20GB(不限时)</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermao.快车.com?c=USNCXQ" aria-label="点击购买 网际快车" rel="sponsored nofollow">点击购买</a> |
-| 5 | [cocoduck](/vpnrecs/cocoduck/) | <strong class="compare-amount">15元</strong><span class="compare-flow">150G/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.cocoduck.site/auth/register?code=25c8b515df" aria-label="点击购买 cocoduck" rel="sponsored nofollow">点击购买</a> |
+| 5 | [cocoduck](/vpnrecs/cocoduck/) | <strong class="compare-amount">17元</strong><span class="compare-flow">100GB/月</span> | <span class="home-summary-state-yes">是</span> | 未确认 | <a class="home-summary-purchase no-external-link-icon" href="https://www.cocoduck.site/auth/register?code=25c8b515df" aria-label="点击购买 cocoduck" rel="sponsored nofollow">点击购买</a> |
 | 6 | [阿达西](/vpnrecs/zf12sje8/) | <strong class="compare-amount">3元</strong><span class="compare-flow">20G/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://adaxi.net/?r=68917" aria-label="点击购买 阿达西" rel="sponsored nofollow">点击购买</a> |
-| 7 | [冲上云霄](/vpnrecs/dycrz2ch/) | <strong class="compare-amount">5元</strong><span class="compare-flow">80G/30天</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://cpdd.one/?r=32083" aria-label="点击购买 冲上云霄" rel="sponsored nofollow">点击购买</a> |
+| 7 | [冲上云霄](/vpnrecs/dycrz2ch/) | <strong class="compare-amount">5元</strong><span class="compare-flow">80G/30天</span><br class="compare-break"><span class="compare-billing">历史记录</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://cpdd.one/?r=32083" aria-label="点击购买 冲上云霄" rel="sponsored nofollow">点击购买</a> |
 | 8 | [u1s1](/vpnrecs/机场推荐u1s1.html) | <strong class="compare-amount">20元</strong><span class="compare-flow">120G/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.vipaff.cc/#/?code=FC32x5Vs" aria-label="点击购买 u1s1" rel="sponsored nofollow">点击购买</a> |
 | 9 | [大哥云](/vpnrecs/994p0u8j/) | <strong class="compare-amount">19.9元</strong><span class="compare-flow">100G/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermao.666glc.com/#/register?code=peAVAa8D" aria-label="点击购买 大哥云" rel="sponsored nofollow">点击购买</a> |
 | 10 | [龙猫云](/vpnrecs/b6t9mwuv/) | <strong class="compare-amount">15元</strong><span class="compare-flow">100G/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.lmvipaff.com/register?aff=aOkm2wPW" aria-label="点击购买 龙猫云" rel="sponsored nofollow">点击购买</a> |
@@ -86,9 +93,11 @@ description: 对比机场套餐的付款周期、流量、通用订阅与不限�
 | 64 | [可信云](/vpnrecs/kexinyun/) | <strong class="compare-amount">9元</strong><span class="compare-flow">45GB/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.kosingaff.com/#/register?code=aG3TCu1y" aria-label="点击购买 可信云" rel="sponsored nofollow">点击购买</a> |
 | 65 | [暮光加速](/vpnrecs/twilight-airport/) | <strong class="compare-amount">20元</strong><span class="compare-flow">120GB/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.twilightaff.com/#/?code=4lhDLNFL" aria-label="点击购买 暮光加速" rel="sponsored nofollow">点击购买</a> |
 | 66 | [隐形人](/vpnrecs/invisible-airport/) | <strong class="compare-amount">24元</strong><span class="compare-flow">144GB/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://varnexa.invisibleaff.com/#/?code=8q7IHM5V" aria-label="点击购买 隐形人" rel="sponsored nofollow">点击购买</a> |
-| 67 | [灵猫网络](/vpnrecs/civetnet-airport/) | <strong class="compare-amount">85元</strong><span class="compare-flow">45GB/年</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi.civetaff.com/#/?code=Ammn9sdD" aria-label="点击购买 灵猫网络" rel="sponsored nofollow">点击购买</a> |
+| 67 | [灵猫网络](/vpnrecs/civetnet-airport/) | <strong class="compare-amount">85元</strong><span class="compare-flow">/年，45GB/月</span><br class="compare-break"><strong class="compare-amount">25元</strong><span class="compare-flow">150GB/月</span><br class="compare-break"><span class="compare-billing">含年付档</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi.civetaff.com/#/?code=Ammn9sdD" aria-label="点击购买 灵猫网络" rel="sponsored nofollow">点击购买</a> |
 | 68 | [GW云洞](/vpnrecs/gw-cloud-tunnel/) 新上 | <strong class="compare-amount">15元</strong><span class="compare-flow">100GB/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ss.grrnc.com/#/register?code=CphE8F0s" aria-label="点击购买 GW云洞" rel="sponsored nofollow">点击购买</a> |
 | 69 | [Lumo](/vpnrecs/lumo/) | <strong class="compare-amount">119元</strong><span class="compare-flow">/年365GiB/年</span><br class="compare-break"><strong class="compare-amount">29元</strong><span class="compare-flow">/月150GiB/月（资料价）</span><br class="compare-break"><span class="compare-billing">含年付档</span> | 需核客户端版本 | 未确认 | <a class="home-summary-purchase no-external-link-icon" href="https://s1.lumo-invite.com/sign-up/?code=Duy8hdoL" aria-label="点击购买 Lumo" rel="sponsored nofollow">点击购买</a> |
+
+</div>
 
 </div>
 

@@ -132,3 +132,50 @@ html[data-theme="dark"] [vp-content] .home-summary-state-no { color: #eda5a5; }
 [vp-content] .compare-v2 .compare-flow { display: block; }
 [vp-content] .compare-v2 .compare-billing { display: block; font-size: .8em; line-height: 1.45; color: var(--text-color); opacity: .85; margin-top: .3rem; }
 [vp-content] .compare-v2 .compare-break { display: none; }
+
+/* Selection directory: isolated from article layouts. */
+.airport-directory { min-width: 0; }
+[vp-content] .airport-quicklinks { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .6rem; margin: 1rem 0; }
+[vp-content] .airport-quicklinks a { display:flex; flex-direction:column; gap:.2rem; padding:.8rem .9rem; border:1px solid var(--reading-line); border-radius: .45rem; color:var(--text-color); font-size:.96rem; line-height:1.4; text-decoration:none; background:var(--reading-soft); }
+[vp-content] .airport-quicklinks a:hover { border-color:var(--reading-link); text-decoration:none; }
+.airport-quicklinks span { font-size:.78rem; color:var(--text-color); opacity:.78; }
+.airport-filters form { background:var(--reading-soft); border:1px solid var(--reading-line); border-radius:.5rem; padding:.75rem; }
+.airport-filter-fields { display:grid; grid-template-columns:1.4fr repeat(4,minmax(0,1fr)); gap:.5rem; }
+.airport-filter-fields label { min-width:0; display:flex; flex-direction:column; gap:.2rem; font-size:.78rem; line-height:1.35; }
+.airport-filter-fields input, .airport-filter-fields select, .airport-filter-footer button { box-sizing:border-box; min-width:0; width:100%; font:inherit; font-size:.86rem; min-height:36px; color:var(--text-color); background:var(--bg-color); border:1px solid var(--reading-line); border-radius:.3rem; padding:.3rem .4rem; }
+.airport-filter-fields select:disabled { opacity:.5; }
+.airport-filter-footer { display:flex; align-items:center; justify-content:space-between; gap:.75rem; font-size:.82rem; padding-top:.5rem; line-height:1.35; }
+.airport-filter-footer button { width:auto; cursor:pointer; }
+[vp-content] .airport-empty { margin:.5rem 0 0; font-size:.9rem; }
+[vp-content] .airport-table { margin-block:.65rem 1.2rem; border:1px solid var(--reading-line); border-radius:.5rem; padding:0 .3rem .3rem; }
+[vp-content] .airport-table table { min-width:650px; }
+[vp-content] .airport-table th { text-transform:none; background:var(--reading-soft); }
+[vp-content] .airport-table th, [vp-content] .airport-table td { padding:.58rem .65rem; white-space:nowrap; }
+[vp-content] .airport-table td:nth-child(3) { white-space:normal; min-width:172px; }
+[vp-content] .airport-table td:last-child { padding-right:.7rem; }
+[vp-content] .airport-table tr[hidden] { display:none !important; }
+[vp-content] .airport-table .compare-amount { font-size:1.02rem; }
+[vp-content] .airport-table .compare-flow, [vp-content] .airport-table .compare-billing { font-size:.82rem; }
+[vp-content] .airport-history { border:1px solid var(--reading-line); border-radius:.45rem; padding:.65rem .9rem; }
+.airport-history summary { cursor:pointer; font-weight:600; }
+@media (max-width: 719px) {
+  [vp-content] .airport-quicklinks { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.3rem; }
+  [vp-content] .airport-quicklinks a { padding:.6rem .35rem; font-size:.8rem; }
+  .airport-quicklinks span { font-size:.7rem; }
+  .airport-filter-fields { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .airport-filter-fields .filter-search { grid-column:1/-1; }
+  [vp-content] .airport-table th, [vp-content] .airport-table td { padding:.55rem .5rem; }
+}
+/* Compact directory header and one-line single-price rows, refined after browser review. */
+[vp-content] .airport-quicklinks { display:flex; flex-wrap:wrap; gap:.4rem; margin-block:.65rem .6rem; }
+[vp-content] .airport-quicklinks a { display:flex; flex-direction:row; align-items:baseline; gap:.45rem; padding:.45rem .7rem; background:transparent; font-size:.9rem; }
+[vp-content] .airport-quicklinks span { font-size:.73rem; }
+[vp-content] h2:has(+ p + .airport-directory) { margin-top:1rem; }
+[vp-content] .airport-table .compare-flow { display:inline; margin-inline-start:.35em; }
+[vp-content] .airport-table .compare-billing { display:inline; margin-inline-start:.3em; opacity:.78; }
+[vp-content] .airport-table .compare-break:has(+ .compare-amount) { display:initial; }
+[vp-content] .airport-table td:nth-child(3) { min-width:190px; }
+@media (max-width:719px) {
+  [vp-content] .airport-quicklinks a { flex:1 1 auto; padding:.4rem .5rem; font-size:.8rem; }
+  [vp-content] .airport-quicklinks span { display:none; }
+}
