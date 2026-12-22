@@ -10,7 +10,7 @@ description: 汇总 Clash、Shadowrocket 等客户端的下载、安装、订阅
 
 ## Telegram 搜索更新
 
-- [极搜关停：神马、快搜和快搜群入口](/doc/jisou-shutdown/)。
+- [极搜关停：神马、快搜和搜罗搜索入口](/doc/jisou-shutdown/)。
 
 ## 按设备开始
 

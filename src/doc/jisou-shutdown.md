@@ -1,6 +1,6 @@
 ---
 title: 极搜跑路了吗？Telegram 搜索平替与原退款安排
-description: 极搜 12 月 2 日宣布关停 Telegram 资源搜索业务，没有新机器人接班。整理神马、快搜和快搜群入口，以及原公告列出的 12 月 7 日退款申请截止日。
+description: 极搜 12 月 2 日宣布关停 Telegram 资源搜索业务，没有新机器人接班。整理神马、快搜、搜罗及搜索群入口，以及原公告列出的 12 月 7 日退款申请截止日。
 permalink: /doc/jisou-shutdown/
 date: 2026-12-02
 lastUpdated: true
@@ -23,6 +23,7 @@ tags:
 | **[神马搜索群 @shmsos](https://t.me/shmsos)** | 群里也有神马搜索机器人。 |
 | [快搜机器人（@kuai）](https://t.me/kuai?start=a_O1BY2O) | 用同一个关键词再查一次，两个工具的结果不一定一样。 |
 | **[加入快搜群 @kuaiso12](https://t.me/kuaiso12)** | 想交流怎么搜，可以进群问问。 |
+| <a href="https://t.me/souluo1bot?start=sh_ermao" rel="sponsored nofollow">搜罗（@souluo1bot）</a> | 据服务商介绍，可搜索公开群组和频道；发送 `/check @频道名` 可查看近 30 天阅读量中位数与历史改名记录，辅助识别异常。结果不等于身份证明，仍需从官方来源核对。 |
 
 进机器人后点 **Start（开始）** 就能输入关键词。如果你是找某家服务商的公告频道，先用品牌名定位，再去服务商官网核对账号。机器人搜到的同名群，不一定是官方群。
 
