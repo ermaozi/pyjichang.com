@@ -1,6 +1,6 @@
 ---
-title: 2026 AI 会员怎么开通？ChatGPT、Claude、Gemini 与 Grok 付款和认证指南
-description: ChatGPT Plus/Pro、Claude Pro/Max、Google AI Pro/Ultra 和 Grok 会员的正规订阅渠道、免海外信用卡的地区付款选项、拒付排查及 Claude 官方本人身份认证方法。
+title: 2026 AI 会员代充价格对比：ChatGPT、Claude、Gemini、Grok 开通指南
+description: ChatGPT Plus、Claude Pro、Gemini Pro、Grok 个人会员代充报价与下单条件，附官方付款渠道、订阅冲突检查和 Claude 本人身份验证说明。
 lastUpdated: true
 permalink: /doc/ai-membership-payment/
 tags:
@@ -13,7 +13,28 @@ tags:
 
 Clash 或小火箭已经配置好了，网页也能正常打开，为什么 AI 会员还是开通不了？因为网络连接、账号资格和付款渠道其实是三件不同的事。能打开网页，不意味着所在地区、银行卡或应用商店一定符合会员开通条件。
 
-如果没有海外信用卡，建议先看看官方是否提供适用于自己所在地区的其他付款选项，不着急买代充卡密或共享账号。
+对于平台及商家均支持的境外用户，如果手头没有合适的付款方式，可以比较官方结算与第三方个人会员代充的价格、条件，尽量使用自己持有的账号，不买来路不明的成品号。
+
+## AI 会员代充价格与购买入口
+
+下面是 AI 源头批发站 2026 年 12 月 23 日公开的美元报价，按实际订单结算金额为准。
+
+| 会员 | 商家报价 | 购买入口 |
+| --- | --- | --- |
+| ChatGPT Plus | 卡充 **$16.85** / iOS **$18.79** | <a href="https://aiyuantou.shop/item/1000038?from=466773" rel="sponsored noopener">查看套餐</a> |
+| Claude Pro | **$19.23/月** | <a href="https://aiyuantou.shop/item/1000082?from=466773" rel="sponsored noopener">查看套餐</a> |
+| Gemini Pro | **$20.72/月** | <a href="https://aiyuantou.shop/item/1000076?from=466773" rel="sponsored noopener">查看套餐</a> |
+| Grok | Plus **$10.14** / Premium $32.50 / Super $104.07 / Ultra $200.98 | <a href="https://aiyuantou.shop/item/1000002?from=466773" rel="sponsored noopener">查看套餐</a> |
+
+商家标示 USDT 手续费 0%、支付宝手续费 4%。本文含佣金合作入口，商家并非官方授权代理；其 [服务条款](https://aiyuantou.shop/user/help/article.21) 明确不向中国大陆地区用户提供服务，仅供符合平台及商家地区资格的境外用户参考。
+
+## 下单之前，先选对渠道
+
+1. **ChatGPT Plus**：商家称 30 天订阅覆盖，账号封禁不在保障范围内。卡充要求旧 iOS 订阅到期至少 72 小时；iOS 覆盖可能丢失原订阅剩余天数。
+2. **Claude Pro**：该商家渠道限 2026 年 9 月 15 日前注册、本人已完成官方身份认证、无冲突订阅的账号；并不保证激活。新账号可先查官方订阅方式。
+3. **Gemini、Grok**：商家标称 30 天订阅覆盖，封禁不保。选择正确套餐，确认所需权益、退款及实际结算额再下单。
+
+商家提供卡密和订单记录，购买后以自己账号的官方订阅状态与商家订单核对。不要向他人提供密码、会话、身份证件或验证链接；凡要求移交这些信息的流程，建议停止。
 
 ## 主流 AI 会员官方入口
 
