@@ -18,7 +18,7 @@ description: 便宜机场推荐与VPN套餐价格对比，收录69项资料，�
 
 ## 汇总
 
-套餐为资料报价，年付折算不等于月付。首次使用建议先看短周期套餐。部分链接含推广参数（[说明](/disclosure.html)）。
+按表中所列月付档筛选；历史记录、年付折算价不参与月付预算比较。SSONE 的「前往」是原 FlyBit 推广入口。部分链接含推广参数（[说明](/disclosure.html)）。
 
 <div class="airport-directory" data-airport-directory>
 
@@ -28,7 +28,7 @@ description: 便宜机场推荐与VPN套餐价格对比，收录69项资料，�
 
 | 序号 | 名称与详情 | 金额 / 流量 / 付款口径 | 通用订阅 | 不限时套餐 | 官网 |
 | ---: | --- | --- | :---: | :---: | --- |
-| 1 | [flybit](/vpnrecs/q8yp9r2b/) | <strong class="compare-amount">15元</strong><span class="compare-flow">128G/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://goflybit.com/#/register?code=7h1NCdM7" aria-label="点击购买 flybit" rel="sponsored nofollow">点击购买</a> |
+| 1 | [flybit](/vpnrecs/q8yp9r2b/) | <strong class="compare-amount">15元</strong><span class="compare-flow">128G/月</span><br class="compare-break"><span class="compare-billing">历史记录</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://goflybit.com/#/register?code=7h1NCdM7" aria-label="点击购买 flybit" rel="sponsored nofollow">点击购买</a> |
 | 2 | [XSUS](/vpnrecs/bc6o8acd/) | — | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://xsus.cloud/register?code=xJFcT1Dw" aria-label="点击购买 XSUS" rel="sponsored nofollow">点击购买</a> |
 | 3 | [xxyun](/vpnrecs/xxyun/) | <strong class="compare-amount">9.99元</strong><span class="compare-flow">100GB/月</span><br class="compare-break"><span class="compare-billing">月付</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.xxyun.ai/?code=HOWnn58c" aria-label="点击购买 xxyun" rel="sponsored nofollow">点击购买</a> |
 | 4 | [网际快车](/vpnrecs/wjkc/) | <strong class="compare-amount">6.8元</strong><span class="compare-flow">20GB(不限时)</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermao.快车.com?c=USNCXQ" aria-label="点击购买 网际快车" rel="sponsored nofollow">点击购买</a> |
@@ -78,7 +78,7 @@ description: 便宜机场推荐与VPN套餐价格对比，收录69项资料，�
 | 48 | [浪网](/vpnrecs/wangwang-airport/) | <strong class="compare-amount">30元</strong><span class="compare-flow">150GB/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.wavenetaff.com/#/?code=hghwewpc" aria-label="点击购买 浪网" rel="sponsored nofollow">点击购买</a> |
 | 49 | [梯子云（LadderCloud）](/vpnrecs/laddercloud/) | <strong class="compare-amount">25元</strong><span class="compare-flow">125GB/月</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.ladderaff.com/#/?code=VZVXWbiq" aria-label="点击购买 梯子云（LadderCloud）" rel="sponsored nofollow">点击购买</a> |
 | 50 | [无忧链接](/vpnrecs/wuyoulink/) | <strong class="compare-amount">12.92元</strong><span class="compare-flow">100GB/月</span><br class="compare-break"><span class="compare-billing">历史折扣</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi01.worryfreeaff.com/#/?code=xSLORrqb" aria-label="点击购买 无忧链接" rel="sponsored nofollow">点击购买</a> |
-| 51 | [ssone](/vpnrecs/8jxmo76u/) | <strong class="compare-amount">15元</strong><span class="compare-flow">128GB/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.flybit6202.com/#/register?code=MmE2PsQJ" aria-label="点击购买 ssone" rel="sponsored nofollow">点击购买</a> |
+| 51 | [ssone](/vpnrecs/8jxmo76u/) | <strong class="compare-amount">15元</strong><span class="compare-flow">128GB/月</span><br class="compare-break"><span class="compare-billing">历史记录</span> | <span class="home-summary-state-yes">是</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.flybit6202.com/#/register?code=MmE2PsQJ" aria-label="前往 FlyBit（SSONE 原推广入口）" title="前往 FlyBit" rel="sponsored nofollow">前往</a> |
 | 52 | [青云梯](/vpnrecs/mcridsxx/) | <strong class="compare-amount">8 元</strong><span class="compare-flow">60g/月(年付)</span><br class="compare-break"><span class="compare-billing">年付折算</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://ermaozi02.qytvipaff.cc/register?aff=W5ICDu2y" aria-label="点击购买 青云梯" rel="sponsored nofollow">点击购买</a> |
 | 53 | [老头vpn](/vpnrecs/rklwp5go/) | <strong class="compare-amount">25元</strong><span class="compare-flow">150G/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-no">无</span> | <a class="home-summary-purchase no-external-link-icon" href="https://www.chattous.net/register?code=3OWtZ9Bi" aria-label="点击购买 老头vpn" rel="sponsored nofollow">点击购买</a> |
 | 54 | [99吧](/vpnrecs/99bar/) | <strong class="compare-amount">9.9元</strong><span class="compare-flow">70GB/月</span> | <span class="home-summary-state-no">否</span> | <span class="home-summary-state-yes">有</span> | <a class="home-summary-purchase no-external-link-icon" href="https://99vpn.bar/#/register?code=qzpkbzHF" aria-label="点击购买 99吧" rel="sponsored nofollow">点击购买</a> |
@@ -446,7 +446,7 @@ Sogo云定位偏新手友好，提供自研客户端一键使用，同时支持�
 
 ### ssone
 
-注册链接：[m.ssone.io](https://www.flybit6202.com/#/register?code=MmE2PsQJ)
+[前往 FlyBit（原推广入口）](https://www.flybit6202.com/#/register?code=MmE2PsQJ)
 
 邀请码：aBHsE1pF
 

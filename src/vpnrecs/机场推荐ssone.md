@@ -1,6 +1,6 @@
 ---
 title: ✈️机场推荐【SSONE】 - 月付入门
-description: ssone机场，10元 100G/月，高性价比、稳定可靠、便宜机场。 ssone官网地址：hello-ssone.com
+description: SSONE 机场历史月付套餐、官方网站、订阅兼容性及使用教程，当前报价以官方网站结算页为准。
 lastUpdated: true
 permalink: /vpnrecs/8jxmo76u/
 tags:
@@ -18,29 +18,23 @@ tags:
 >
 > 主站原文：[https://www.ermao.net/article/8jxmo76u/](https://www.ermao.net/article/8jxmo76u/)
 
-ssone机场，10元 100G/月，高性价比、稳定可靠、便宜机场。
-
-ssone官网地址：[hello-ssone.com](https://www.flybit6202.com/#/register?code=MmE2PsQJ)
-
-
+SSONE 的旧套餐记录中出现过 10 元和 15 元的月付档。现行套餐价格以其账户内结算页为准。
 
 ## ssone 官网地址
 
-[hello-ssone.com](https://www.flybit6202.com/#/register?code=MmE2PsQJ)
+[SSONE 官方网站及常见问题](https://m.ssone.io/faq?lang=zh-cn)列有官方入口、客户端和退款规则。
+
+[前往 FlyBit（原推广入口）](https://www.flybit6202.com/#/register?code=MmE2PsQJ)
 
 ## ssone 机场简介
 
-最便宜的订阅有10元 100G/月。
+历史资料曾列 10 元 / 60G、10 元 / 100G 及 15 元 / 128GB 的月付档，口径不一致，暂不纳入现价筛选。官方 FAQ 说明支持 Clash、Shadowrocket 等兼容客户端，多设备共用套餐流量；购买后不退款。
 
-这家机场是我自己用的，价格实惠，节点较多，节点质量也非常高，速度快，支持 Netflix、ChatGPT。
-
-客服响应及时，强烈推荐这个机场。
-
-![ssone价格](https://image.ermao.net/images/article/8jxmo76u/image-1.png)
+![ssone历史价格截图](https://image.ermao.net/images/article/8jxmo76u/image-1.png)
 
 ## ssone 机场测试
 
-![ssone测试](https://image.ermao.net/images/article/8jxmo76u/image.png)
+![ssone历史测速](https://image.ermao.net/images/article/8jxmo76u/image.png)
 
 ## 机场汇总
 

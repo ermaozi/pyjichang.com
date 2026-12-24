@@ -17,3 +17,28 @@ assert.equal(matchesAirport(make([m('22.8元','/月起')]),{budget:'30'}),true);
 assert.equal(matchesAirport(make([m('9元','45GB/月')],'','未确认'),{plan:'pack'}),false);
 assert.equal(matchesAirport(make([m('15元','100GB/月')],'','有','否'),{universal:'yes'}),false);
 console.log('16项筛选回归通过');
+
+// Regression against the actual two directories (not only synthetic records).
+import fs from 'node:fs/promises';
+const strip = s => s.replace(/<[^>]*>/g, '').trim();
+const tableRecords = source => source.split('\n').filter(line => /^\| \d+ \|/.test(line)).map(line => {
+  const [rank,name,price,subscription,pack,link] = line.split('|').slice(1,-1).map(s=>s.trim());
+  const plans = [...price.matchAll(/<strong class="compare-amount">([^<]*)<\/strong><span class="compare-flow">([^<]*)<\/span>/g)]
+     .map(([,amount,period]) => ({amount,period}));
+  return {rank: Number(rank), name: strip(name), priceText: strip(price), plans,
+    priceNote: price.match(/<span class="compare-billing">([^<]*)<\/span>/)?.[1] ?? '',
+    subscription: strip(subscription), pack: strip(pack), link};
+});
+let firstDirectory;
+for (const file of ['src/README.md', 'src/vpnrecs/README.md']) {
+  const records = tableRecords(await fs.readFile(file,'utf8'));
+  assert.ok(records.length > 0, file);
+  assert.equal(records.filter(r=>matchesAirport(r,{})).length, records.length,file);
+  assert.deepEqual(records.map(r=>r.rank), Array.from({length:records.length},(_,i)=>i+1),file);
+  const result=records.filter(r=>matchesAirport(r,{plan:'monthly',budget:'15',flow:'100'}));
+  const historical=records.filter(r=>/历史|限时记录|资料价|资料记录|折算|已停止|待核/.test(r.priceText));
+  for (const row of historical) assert.equal(matchesAirport(row,{plan:'monthly',budget:'15',flow:'100'}),false,file+' '+row.name);
+  if (firstDirectory) assert.deepEqual(records,firstDirectory,'两个汇总的行、套餐及购买入口需同步');
+  else firstDirectory=records;
+  console.log(file+': 全部 '+records.length+' 项；15元、100GB起 '+result.length+' 项，旧记录不纳入');
+}
