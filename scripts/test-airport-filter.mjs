@@ -30,8 +30,19 @@ const tableRecords = source => source.split('\n').filter(line => /^\| \d+ \|/.te
     subscription: strip(subscription), pack: strip(pack), link};
 });
 let firstDirectory;
+const expectedMain = 'flybit, XSUS, xxyun, 网际快车, cocoduck, 老头vpn, 阿达西, 百变小樱, 冲上云霄, 龙猫云, 青云梯, 智联网络, Edge-X, 大哥云, 星岛梦, 随便云, u1s1, 影子云, GW云洞, 灯塔cloud, uuone, Runway, 加速啦, 锦云, TNT, 全球云, 无忧链接, 环球梯, 闪狐云, 闪电鼠, 灵猫网络, 极连云, 纵云梯, 梯子云（LadderCloud）, 速界, Lumo, 跨界云, 榴莲云, 山水云, 光年梯, 神行加速, 云图高速, 秒秒云, 隐形人, Firefly, 梦想云, 二猫云, 一翻云, 寰宇云, superbiu, 浪网, 可信云, sogo云, 边缘节点, 掌中世界, 光速云'.split(', ');
+const expectedFolded = '迅达, 唯兔云, Danke, CyberGuard, 白羊星, 瞬云, ssone, 99吧, Aladdin, 好鸭云, xxai, 快狸, 暮光加速'.split(', ');
+const rowNames = source => [...source.matchAll(/^\| \d+ \| \[([^\]]+)\]/gm)].map(match => match[1]);
 for (const file of ['src/README.md', 'src/vpnrecs/README.md']) {
-  const records = tableRecords(await fs.readFile(file,'utf8'));
+  const source = await fs.readFile(file,'utf8');
+  const records = tableRecords(source);
+  const folded = source.match(/<details class="airport-other-entries" data-airport-other>([\s\S]*?)<\/details>/);
+  assert.ok(folded, file + ' 其他入口必须为默认关闭的原生折叠区');
+  const main = source.slice(0, folded.index);
+  assert.deepEqual(rowNames(main), expectedMain, file + ' 主表排序');
+  assert.deepEqual(rowNames(folded[1]), expectedFolded, file + ' 折叠资料');
+  assert.equal(new Set([...rowNames(main), ...rowNames(folded[1])]).size, 69, file + ' 69条资料无遗漏或重复');
+  assert.ok(source.includes('按本站推广合作表现调整，并非速度、质量或价格排名'), file + ' 商业排序披露');
   assert.ok(records.length > 0, file);
   assert.equal(records.filter(r=>matchesAirport(r,{})).length, records.length,file);
   assert.deepEqual(records.map(r=>r.rank), Array.from({length:records.length},(_,i)=>i+1),file);
