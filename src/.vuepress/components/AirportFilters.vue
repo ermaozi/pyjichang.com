@@ -10,32 +10,42 @@ const flow = ref("");
 const universal = ref("all");
 const count = ref(0);
 const total = ref(0);
+const otherCount = ref(0);
+const otherTotal = ref(0);
 let entries = [];
 function reset() {
   search.value = ""; plan.value = "all"; budget.value = ""; flow.value = ""; universal.value = "all";
 }
 function apply() {
   let n = 0;
-  for (const { row, record } of entries) {
+  let other = 0;
+  for (const { row, record, isOther } of entries) {
     const visible = matchesAirport(record, { search: search.value, plan: plan.value, budget: budget.value, flow: flow.value, universal: universal.value });
     row.hidden = !visible;
-    if (visible) n++;
+    if (visible) {
+      if (isOther) other++;
+      else n++;
+    }
   }
   count.value = n;
+  otherCount.value = other;
 }
 onMounted(async () => {
   await nextTick();
-  const table = root.value?.closest("[data-airport-directory]")?.querySelector("table");
-  entries = Array.from(table?.tBodies[0]?.rows ?? []).map(row => {
+  const directory = root.value?.closest("[data-airport-directory]");
+  const rows = Array.from(directory?.querySelectorAll(".airport-table table") ?? [])
+    .flatMap(table => Array.from(table.tBodies[0]?.rows ?? []));
+  entries = rows.map(row => {
     const [sequence, name, price, subscription, pack] = Array.from(row.cells);
     const plans = [...price.querySelectorAll(".compare-amount")].map(amount => ({
       amount: amount.textContent, period: amount.nextElementSibling?.textContent ?? ""
     }));
     const priceNote = price.querySelector(".compare-billing")?.textContent ?? "";
-    return { row, record: { name: name.textContent, priceText: price.textContent, plans,
+    return { row, isOther: Boolean(row.closest("[data-airport-other]")), record: { name: name.textContent, priceText: price.textContent, plans,
       priceNote, subscription: subscription.textContent.trim(), pack: pack.textContent.trim() } };
   });
-  total.value = entries.length;
+  total.value = entries.filter(entry => !entry.isOther).length;
+  otherTotal.value = entries.length - total.value;
   if (entries.length) { ready.value = true; apply(); }
 });
 watch([search, plan, budget, flow, universal], apply);
@@ -54,8 +64,8 @@ onBeforeUnmount(() => { for (const { row } of entries) row.hidden = false; });
         <label><span>每月流量</span><select v-model="flow" :disabled="!supportsMonthlyFilters(plan)"><option value="">不限</option><option value="100">100GB起</option><option value="150">150GB起</option><option value="300">300GB起</option></select></label>
         <label><span>通用订阅</span><select v-model="universal"><option value="all">不限</option><option value="yes">支持</option><option value="no">不支持</option></select></label>
       </div>
-      <div class="airport-filter-footer"><span role="status" aria-live="polite">显示 {{ count }} / {{ total }} 项 · 预算按实付月费筛选</span><button type="button" @click="reset">清空筛选</button></div>
-      <p v-if="count === 0" class="airport-empty">没有匹配的资料，试试放宽预算或流量条件。</p>
+      <div class="airport-filter-footer"><span role="status" aria-live="polite">主表 {{ count }} / {{ total }} 项<span v-if="otherTotal"> · 折叠资料 {{ otherCount }} / {{ otherTotal }} 项（下方展开）</span> · 预算按实付月费筛选</span><button type="button" @click="reset">清空筛选</button></div>
+      <p v-if="count === 0 && otherCount === 0" class="airport-empty">没有匹配的资料，试试放宽预算或流量条件。</p>
     </form>
   </div>
 </template>

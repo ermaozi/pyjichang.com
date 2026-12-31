@@ -179,3 +179,8 @@ html[data-theme="dark"] [vp-content] .home-summary-state-no { color: #eda5a5; }
   [vp-content] .airport-quicklinks a { flex:1 1 auto; padding:.4rem .5rem; font-size:.8rem; }
   [vp-content] .airport-quicklinks span { display:none; }
 }
+
+/* The remaining directory stays collapsed by default, with native keyboard support. */
+[vp-content] .airport-other-entries { min-width:0; border:1px solid var(--reading-line); border-radius:.45rem; padding:.65rem .9rem; margin-block:.65rem 1.2rem; }
+[vp-content] .airport-other-entries summary { cursor:pointer; font-weight:600; }
+[vp-content] .airport-other-entries .airport-table { margin-block:.65rem 0; }
