@@ -12,6 +12,10 @@ description: 汇总 Clash、Shadowrocket 等客户端的下载、安装、订阅
 
 - [极搜关停：神马、快搜和搜罗搜索入口](/doc/jisou-shutdown/)。
 
+## 选购指南
+
+- [ZoogVPN 和机场订阅有什么区别？免费 10GB 够用吗？](/doc/zoogvpn-vs-airport/)。
+
 ## 按设备开始
 
 先确认服务商支持的客户端与订阅格式，再选择对应教程。已有订阅的读者，可在教程中继续查看导入、选择节点和连接测试步骤。
