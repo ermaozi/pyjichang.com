@@ -85,7 +85,7 @@ flybit机场支持 Clash、Shadowrocket、V2Ray 等主流代理客户端。
 
 ## 延伸阅读
 
-- [2026年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
+- [2027年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
 - [如何选择VPN机场避坑指南](https://www.ermao.net/article/choose-good-airport/)
 - [翻墙机场订阅指南：Clash节点购买、导入与机场推荐](https://www.ermao.net/article/jichang-subscription-guide/)
 

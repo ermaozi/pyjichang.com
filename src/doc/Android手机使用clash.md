@@ -1,7 +1,7 @@
 ---
-title: 2026年 Clash for Android 下载与安装
+title: 2027年 Clash for Android 下载与安装
 description: >-
-  2026年Android手机Clash下载安装教程，简单易用适合新手。学习科学上网、VPN翻墙配置，包含Clash Meta For
+  2027年Android手机Clash下载安装教程，简单易用适合新手。学习科学上网、VPN翻墙配置，包含Clash Meta For
   Android和Clash For Android安装、订阅URL导入和使用指南。
 lastUpdated: true
 permalink: /doc/eh8f4n86/
@@ -17,7 +17,7 @@ tags:
 >
 > 主站原文：[https://www.ermao.net/article/eh8f4n86/](https://www.ermao.net/article/eh8f4n86/)
 
-2026 年实测 Clash for Android 下载与安装，简单易用，适合新手。
+2027 年 Clash for Android 下载与安装指南，沿用原有操作资料；软件版本和界面以官方发布为准。
 
 
 

@@ -88,7 +88,7 @@ tags:
 **买了以后能直接导入 Clash 或小火箭吗？** 先查看后台有没有对应订阅，不能只根据旧版教程判断。
 
 ## 🏆 更多机场推荐
-- 🌟 [2026年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
+- 🌟 [2027年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
 - 💰 [热门便宜机场推荐](https://www.ermao.net/airport/)
 
 ---

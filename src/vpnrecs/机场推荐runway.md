@@ -130,7 +130,7 @@ A：适合预算敏感的新手、日常影音用户，以及对高流量和高�
 
 ## ✅ 总结：Runway是否值得买？
 
-Runway 的核心竞争力在于 **低门槛入门价 + 分层清晰的套餐体系**。如果你主要看重「预算可控、流媒体可用、节点可选」这三点，Runway 是 2026 年值得尝试的新选择之一。
+Runway 的核心竞争力在于 **低门槛入门价 + 分层清晰的套餐体系**。如果你主要看重「预算可控、流媒体可用、节点可选」这三点，2027 年可将 Runway 纳入候选，但先核对最新套餐并做短周期测试。
 
 适合人群：
 
@@ -152,7 +152,7 @@ Runway 的核心竞争力在于 **低门槛入门价 + 分层清晰的套餐体�
 
 ## 延伸阅读
 
-- [2026年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
+- [2027年最新机场推荐汇总](https://www.ermao.net/posts/vpn/)
 - [如何选择VPN机场避坑指南](https://www.ermao.net/article/choose-good-airport/)
 - [翻墙机场订阅指南：Clash节点购买、导入与机场推荐](https://www.ermao.net/article/jichang-subscription-guide/)
 

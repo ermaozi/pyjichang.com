@@ -101,7 +101,7 @@ Edge-X 的公开定位是支持主流流媒体和 AI 服务访问，这对多数
 
 ## 更多机场推荐
 
-- [2026 机场推荐总表](https://www.ermao.net/posts/vpn/)
+- [2027 机场推荐总表](https://www.ermao.net/posts/vpn/)
 - [热门机场速览](https://www.ermao.net/airport/)
 
 ## 常见问题
