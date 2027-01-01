@@ -1,5 +1,5 @@
 ---
-title: 2026 AI 会员代充价格对比：ChatGPT、Claude、Gemini、Grok 开通指南
+title: 2027 AI 会员代充价格对比：ChatGPT、Claude、Gemini、Grok 开通指南
 description: ChatGPT Plus、Claude Pro、Gemini Pro、Grok 个人会员代充报价与下单条件，附官方付款渠道、订阅冲突检查和 Claude 本人身份验证说明。
 lastUpdated: true
 permalink: /doc/ai-membership-payment/

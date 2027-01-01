@@ -1,7 +1,7 @@
 ---
-title: Shadowrocket(小火箭)新手使用教程2026：下载安装、节点订阅与配置指南(含免费美区ID)
+title: Shadowrocket(小火箭)新手使用教程2027：下载安装、节点订阅与配置指南(含免费美区ID)
 description: >-
-  2026最新Shadowrocket（小火箭）新手使用教程。详细介绍如何在iOS/iPhone/iPad及Mac上下载安装Shadowrocket，如何获取免费美区Apple
+  2027年Shadowrocket（小火箭）新手使用教程。详细介绍如何在iOS/iPhone/iPad及Mac上下载安装Shadowrocket，如何获取免费美区Apple
   ID，以及如何配置节点订阅链接进行科学上网。
 lastUpdated: true
 permalink: /doc/z747kgjd/
@@ -22,7 +22,7 @@ tags:
 > **温馨提示**
 >
 > 由于 Shadowrocket（小火箭）在 App Store 中属于付费软件，如果您没有已购买的账号或者不想花钱，强烈推荐使用全免费的替代客户端：[iOS Clash Mi 使用教程](https://www.ermao.net/blog/clashmi/)。
-本文为2026年最新Shadowrocket（小火箭）使用教程，适用于iPhone、iPad等iOS设备及Mac电脑。我们将手把手教新手朋友如何下载安装Shadowrocket，如何添加节点订阅链接，以及如何开启代理进行科学上网。文章内还提供免费的非国区Apple ID供大家下载Shadowrocket。
+本文为2027年Shadowrocket（小火箭）使用教程，适用于iPhone、iPad等iOS设备及Mac电脑。我们将手把手教新手朋友如何下载安装Shadowrocket，如何添加节点订阅链接，以及如何开启代理进行科学上网。文章内还提供免费的非国区Apple ID供大家下载Shadowrocket。
 
 
 
