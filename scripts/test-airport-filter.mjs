@@ -30,8 +30,8 @@ const tableRecords = source => source.split('\n').filter(line => /^\| \d+ \|/.te
     subscription: strip(subscription), pack: strip(pack), link};
 });
 let firstDirectory;
-const expectedMain = 'flybit, XSUS, xxyun, 网际快车, cocoduck, 老头vpn, 阿达西, 百变小樱, 冲上云霄, 龙猫云, 青云梯, 智联网络, Edge-X, 大哥云, 星岛梦, 随便云, u1s1, 影子云, GW云洞, 灯塔cloud, uuone, Runway, 加速啦, 锦云, TNT, 全球云, 无忧链接, 环球梯, 闪狐云, 闪电鼠, 灵猫网络, 极连云, 纵云梯, 梯子云（LadderCloud）, 速界, Lumo, 跨界云, 榴莲云, 暮光加速, 山水云, 光年梯, 神行加速, 云图高速, 秒秒云, 隐形人, Firefly, 梦想云, 二猫云, 一翻云, 寰宇云, superbiu, 浪网, 可信云, sogo云, 边缘节点, 掌中世界, 光速云'.split(', ');
-const expectedFolded = '迅达, 唯兔云, Danke, CyberGuard, 白羊星, 瞬云, ssone, 99吧, Aladdin, 好鸭云, xxai, 快狸'.split(', ');
+const expectedMain = 'flybit, XSUS, xxyun, 网际快车, cocoduck, 阿达西, 百变小樱, 冲上云霄, 龙猫云, 青云梯, 智联网络, Edge-X, 大哥云, 星岛梦, 随便云, u1s1, 影子云, GW云洞, 灯塔cloud, uuone, Runway, 加速啦, 锦云, TNT, 全球云, 无忧链接, 环球梯, 闪狐云, 闪电鼠, 灵猫网络, 极连云, 纵云梯, 梯子云（LadderCloud）, 速界, Lumo, 跨界云, 榴莲云, 暮光加速, 山水云, 光年梯, 神行加速, 云图高速, 秒秒云, 隐形人, Firefly, 梦想云, 二猫云, 一翻云, 寰宇云, superbiu, 浪网, 可信云, sogo云, 边缘节点, 掌中世界, 光速云'.split(', ');
+const expectedFolded = '老头vpn, 迅达, 唯兔云, Danke, CyberGuard, 白羊星, 瞬云, ssone, 99吧, Aladdin, 好鸭云, xxai, 快狸'.split(', ');
 const rowNames = source => [...source.matchAll(/^\| \d+ \| \[([^\]]+)\]/gm)].map(match => match[1]);
 for (const file of ['src/README.md', 'src/vpnrecs/README.md']) {
   const source = await fs.readFile(file,'utf8');
